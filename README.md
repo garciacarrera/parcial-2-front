@@ -99,3 +99,4 @@ Dentro del main.css que creamos insertamos la siguiente linea
 
 <style scoped></style>
 ```"# parcial-2-front" 
+"# parcial-2-front" 
